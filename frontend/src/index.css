@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body { background: #f6f7f9; color: #0f172a; font-family: Inter, 'Segoe UI', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+
+.card { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 1.1rem 1.25rem; box-shadow: 0 1px 2px rgba(16, 24, 40, .04); }
+.card-title { font-size: .8rem; font-weight: 600; color: #334155; }
+.card-sub { font-size: .75rem; color: #64748b; }
+
+.btn, .btn-primary, .btn-green, .btn-red, .btn-ghost, .btn-amber {
+  display: inline-flex; align-items: center; gap: .35rem; padding: .45rem .85rem; border-radius: 8px; font-size: .82rem; font-weight: 500;
+  border: 1px solid transparent; transition: background .15s, border-color .15s, color .15s; white-space: nowrap; }
+.btn:disabled, .btn-primary:disabled, .btn-green:disabled, .btn-red:disabled, .btn-ghost:disabled, .btn-amber:disabled { opacity: .45; cursor: not-allowed; }
+.btn-primary { background: #2563eb; color: #fff; }
+.btn-primary:hover:not(:disabled) { background: #1d4ed8; }
+.btn-green { background: #16a34a; color: #fff; }
+.btn-green:hover:not(:disabled) { background: #15803d; }
+.btn-red { background: #fff; color: #b91c1c; border-color: #fecaca; }
+.btn-red:hover:not(:disabled) { background: #fef2f2; }
+.btn-ghost { background: #fff; color: #334155; border-color: #d1d5db; }
+.btn-ghost:hover:not(:disabled) { background: #f8fafc; border-color: #94a3b8; }
+.btn-amber { background: #b45309; color: #fff; }
+.btn-amber:hover:not(:disabled) { background: #92400e; }
+
+table.tbl { width: 100%; font-size: .82rem; border-collapse: collapse; }
+table.tbl th { text-align: left; font-size: .72rem; font-weight: 600; color: #64748b; padding: .55rem .5rem; border-bottom: 1px solid #e5e7eb; background: #f9fafb; }
+table.tbl td { padding: .5rem .5rem; border-bottom: 1px solid #f1f5f9; color: #1e293b; }
+table.tbl tbody tr:hover { background: #f8fafc; }
+
+input, select, textarea { background: #fff; border: 1px solid #d1d5db; border-radius: 8px; color: #0f172a; outline: none; }
+input:focus, select:focus { border-color: #2563eb; box-shadow: 0 0 0 3px rgba(37, 99, 235, .12); }
+
+.recharts-cartesian-axis-tick-value { fill: #64748b; font-size: 11px; }
+.recharts-default-tooltip { border-radius: 8px; border-color: #e5e7eb !important; }
+
+.live-dot { width: 7px; height: 7px; border-radius: 999px; background: #16a34a; display: inline-block; box-shadow: 0 0 0 3px rgba(22, 163, 74, .15); }
+.fresh-row { animation: fresh 2.5s ease-out both; }
+@keyframes fresh { from { background: #eff6ff; } to { background: transparent; } }
+details > summary::-webkit-details-marker { display: none; }
